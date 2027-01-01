@@ -19,12 +19,12 @@
     "test:e2e:live": "playwright test --grep @live"
   },
   "dependencies": {
-    "@sentry/nextjs": "^11.8.0",
+    "@sentry/nextjs": "^11.29.0",
     "dayjs": "^1.11.23",
     "downloadjs": "^1.4.7",
     "html-to-image": "^1.11.13",
     "html2canvas": "^1.4.1",
-    "next": "^16.4.6",
+    "next": "^16.5.3",
     "number-abbreviate": "^2.0.0",
     "react": "^19",
     "react-dom": "^19",
@@ -32,8 +32,8 @@
   },
   "devDependencies": {
     "@eslint/js": "^10.0.1",
-    "@playwright/test": "^1.64.1",
-    "@tailwindcss/postcss": "^4.3.2",
+    "@playwright/test": "^1.66.1",
+    "@tailwindcss/postcss": "^4.3.5",
     "@types/downloadjs": "^1.4.6",
     "@types/node": "^26",
     "@types/pngjs": "^6.0.5",
@@ -47,11 +47,11 @@
     "eslint-plugin-prettier": "^5.5.7",
     "pngjs": "^7.0.0",
     "postcss": "^8",
-    "prettier": "^3.9.10",
+    "prettier": "^3.10.3",
     "tailwindcss": "^4.3.2",
-    "typescript": "^7.0.2",
+    "typescript": "^7.1.2",
     "typescript-lint": "npm:typescript@^6.0.3",
-    "vite": "^8.3.5",
-    "vitest": "^5.0.5"
+    "vite": "^8.4.6",
+    "vitest": "^5.1.2"
   }
 }
